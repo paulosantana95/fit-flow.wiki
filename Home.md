@@ -6,7 +6,7 @@ O FitFlow é uma aplicação voltada para o gerenciamento de planos de treino pe
 
 Aqui na Wiki do FitFlow, você encontrará informações detalhadas sobre diversos aspectos do projeto. Navegue pelos tópicos abaixo para obter insights sobre as funcionalidades, tecnologias utilizadas e diretrizes de desenvolvimento:
 
-1. [Visão Geral do Projeto](https://github.com/fullstackclub-labs/fitflow/wiki/01.-Vis%C3%A3o-Geral-do-Projeto)
+1. [Visão Geral do Projeto](https://github.com/paulosantana95/fit-flow/wiki/01.-Vis%C3%A3o-Geral-do-Projeto)
    - Saiba mais sobre o propósito e os objetivos do projeto FitFlow. Veja também as principais funcionalidades oferecidas pela aplicação, desde a criação de planos de treino até a visualização de estatísticas.
 
 2. [MVP - Funcionalidades Iniciais](https://github.com/fullstackclub-labs/fitflow/wiki/03.-MVP-%E2%80%90-Funcionalidades-Iniciais)
